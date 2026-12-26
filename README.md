@@ -1,16 +1,27 @@
-## Hi there 👋
+Hey, I'm Natnael Moges
 
-<!--
-**natnael-moges/natnael-moges** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Full-Stack & AI Software Engineer. I build scalable web applications, custom APIs, and practical AI integrations that help businesses cut down manual work and run faster.
 
-Here are some ideas to get you started:
+What I Build
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+• Full-Stack Web Apps: Dashboards, booking platforms, and internal business tools built with React, Next.js, TypeScript, Node.js, PHP, JAVA, and PostgreSQL.
+• AI & Workflow Automation: Customer support agents, lead-capture bots, and Python/Node scripts that connect APIs and automate repetitive tasks.
+• Backend & API Systems: Reliable REST and GraphQL APIs, role-based authentication, third-party webhooks, and database architecture.
+
+Core Stack
+
+• Frontend: TypeScript, JavaScript, React, Next.js, Tailwind CSS, Vite
+• Backend: Node.js, Express, Python, PHP, JAVA, REST & GraphQL APIs
+• Databases & Cloud: PostgreSQL, MySQL, Supabase, Vercel, Render, Git
+• AI & Integrations: Groq, LLM APIs, Autonomous Agents, Webhooks
+
+Featured Projects
+
+Check out my pinned repositories below—including an AI Customer Support & Lead Capture Agent and a Fleet & GPS Tracking Booking Platform. Each pinned repository includes a live deployment link and setup guide.
+
+Work With Me
+
+I take on freelance builds, contract work, and overflow development for founders, agencies, and senior engineers.
+• LinkedIn: www.linkedin.com/in/natnael-moges-582506372
+• Live Demo: ai-lead-capture-agent.vercel.app
+• Email: natnaelmoges890@gmail.com
